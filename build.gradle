@@ -116,6 +116,7 @@ configurations {
 }
 
 dependencies {
+    compileOnly files('libs/appleskin-neoforge-mc1_21-3_0_9.jar')
     compileOnly files('libs/SereneSeasons-neoforge-1_21_1-10_1_0_9.jar')
     compileOnly files('libs/ToughAsNails-neoforge-1_21_1-10_1_0_13.jar')
 
